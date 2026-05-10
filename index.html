@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI House Price Prediction</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="animated-bg"></div>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🏠 HOUSE PRICE PREDICTION
+        </div>
+
+        <ul>
+            <li>Home</li>
+            <li>Analytics</li>
+            <li>Prediction</li>
+            <li>Dashboard</li>
+        </ul>
+
+    </nav>
+
+    <section class="hero-section">
+
+        <div class="left-panel">
+
+            <div class="tag-box">
+                ✨ Real Estate 
+            </div>
+
+            <h1>
+                Predict Future
+                <span>House Prices</span>
+            </h1>
+
+            <p>
+                Advanced machine learning powered real-estate prediction platform
+                with futuristic analytics and smart AI insights.
+            </p>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <h2>98%</h2>
+                    <p>Prediction Accuracy</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>50K+</h2>
+                    <p>Properties Analyzed</p>
+                </div>
+
+                <div class="stat-card">
+                    <h2>AI</h2>
+                    <p>Smart Analytics</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="prediction-card">
+
+            <div class="card-glow"></div>
+
+            <h2>🚀 Predict House Price</h2>
+
+            <form action="/predict" method="post">
+
+                <div class="input-box">
+                    <label>📐 Area (sq ft)</label>
+                    <input type="number"
+                           name="area"
+                           placeholder="Enter property area"
+                           required>
+                </div>
+
+                <div class="input-box">
+                    <label>🛏 Bedrooms</label>
+                    <input type="number"
+                           name="bedrooms"
+                           placeholder="Enter bedrooms"
+                           required>
+                </div>
+
+                <div class="input-box">
+                    <label>🛁 Bathrooms</label>
+                    <input type="number"
+                           name="bathrooms"
+                           placeholder="Enter bathrooms"
+                           required>
+                </div>
+
+                <button type="submit">
+                    Predict Price ⚡
+                </button>
+
+            </form>
+
+            <div class="prediction-result">
+                <h3>{{ prediction_text }}</h3>
+            </div>
+
+            <div class="mini-features">
+
+                <div class="mini-box">
+                    ⚡ Fast Prediction
+                </div>
+
+                <div class="mini-box">
+                    📊 AI Analytics
+                </div>
+
+                <div class="mini-box">
+                    🔒 Secure Data
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
